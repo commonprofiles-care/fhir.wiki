@@ -27,3 +27,6 @@ TBD
 
 # Webdoc understanding of the terms
 TBD
+
+# eHalsomyndigheten understanding of the terms
+TBD
