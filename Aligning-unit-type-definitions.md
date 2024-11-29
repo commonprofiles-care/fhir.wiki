@@ -20,13 +20,25 @@ careProvider = careUnit = performingUnit
 Daniel idea: map all this to relevant HSA levels.
 
 # Karolinska understanding of the terms
-TBD
+careUnit: TBD
+
+careProvider:  TBD
+
+performingUnit: TBD
 
 # Medrave understanding of the terms
-TBD
+careUnit: TBD
+
+careProvider:  TBD
+
+performingUnit: TBD
 
 # Webdoc understanding of the terms
-TBD
+careUnit: TBD
+
+careProvider:  TBD
+
+performingUnit: TBD
 
 # eHalsomyndigheten understanding of the terms
 We are using the definitions in Socialstyrelsens Termbanken if they exist. We have also suggested a definition of "utförare av socialtjänst" very similar to "vårdgivare". Re. hierarchies a careUnit is not a kind of careProvider but would be different kind of FHIR Organization. Care unit is a specific level and not just any unit, whereas performing unit might be any part of an organization, likely to vary across Swedish providers.
