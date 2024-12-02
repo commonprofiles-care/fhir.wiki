@@ -4,6 +4,8 @@ This page gathers the working definitions of the terms - an exersize necessary t
 ## SVOD careUnit
 High level unit responsible for provision of care. A member of this unit has access to all health data this unit is responsible for. This unit can be on a regional basis (e.g. Region of Stockhlm) or a lower level (the one assigned closest to care).
 
+Vårdenhet (https://termbank.socialstyrelsen.se/article.php?tid=538&src_lang=swe, organisatorisk enhet som tillhandahåller hälso- och sjukvård. Anmärkning: Bedömningen av vad som anses vara en vårdenhet sker idag inte med enhetliga nationella principer utan varje huvudman avgör avgränsningen i det enskilda fallet. Vårdenhet kan vara t.ex. vårdcentral, sjukhus, klinik, basenhet, mottagning, vårdavdelning eller motsvarande.)
+
 ## careProvider
 Vårdgivare (https://termbank.socialstyrelsen.se/article.php?tid=629&src_lang=swe, statlig myndighet, region, kommun, annan juridisk person eller enskild näringsidkare som bedriver hälso- och sjukvårdsverksamhet)
 
