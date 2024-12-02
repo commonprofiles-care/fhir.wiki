@@ -6,6 +6,8 @@ High level unit responsible for provision of care. A member of this unit has acc
 
 Vårdenhet (https://termbank.socialstyrelsen.se/article.php?tid=538&src_lang=swe, organisatorisk enhet som tillhandahåller hälso- och sjukvård. Anmärkning: Bedömningen av vad som anses vara en vårdenhet sker idag inte med enhetliga nationella principer utan varje huvudman avgör avgränsningen i det enskilda fallet. Vårdenhet kan vara t.ex. vårdcentral, sjukhus, klinik, basenhet, mottagning, vårdavdelning eller motsvarande.)
 
+SVOD does not mention care unit but refers to sharing of data between "vårdgivare" and "omsorgsgivare".
+
 ## careProvider
 Vårdgivare (https://termbank.socialstyrelsen.se/article.php?tid=629&src_lang=swe, statlig myndighet, region, kommun, annan juridisk person eller enskild näringsidkare som bedriver hälso- och sjukvårdsverksamhet)
 
