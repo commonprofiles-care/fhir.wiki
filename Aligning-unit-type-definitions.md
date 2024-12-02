@@ -34,11 +34,14 @@ careProvider:  TBD
 performingUnit: TBD
 
 # Webdoc understanding of the terms
-careUnit: TBD
 
-careProvider:  TBD
+In Webdoc we only have two levels in the hierarchy careProvider and careUnit. Careprovider follows the definition from socialstyrelsen for Vårdgivare and corresponds to HSA level 3. Small careproviders might only have one careUnit (HSA level 4), but the most common scenario is that there are multiple careUnits for every careProvider. In Webdoc, even when there is only one careUnit for a careProvider, there is a careUnit, so the careProvider can never be the same as the unit. I believe that is the case in the HSA catalogue to, but that has to be confirmed. The performingUnit is always the same as the "SVOD careUnit", we don't have separate concepts for that, and I've never heard of the need for it from our customers. 
 
-performingUnit: TBD
+careUnit: HSA level 4 - the unit/department of a care provider actually performing and being responsible for the care.
+
+careProvider: HSA level 3 - the legal entity - juridisk person. 
+
+performingUnit: Always the same as the careUnit.
 
 # eHalsomyndigheten understanding of the terms
 We are using the definitions in Socialstyrelsens Termbanken if they exist. We have also suggested a definition of "utförare av socialtjänst" very similar to "vårdgivare". Re. hierarchies a careUnit is not a kind of careProvider but would be different kind of FHIR Organization. Care unit is a specific level and not just any unit, whereas performing unit might be any part of an organization, likely to vary across Swedish providers.
