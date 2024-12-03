@@ -55,3 +55,10 @@ careUnit: TBD
 careProvider:  TBD
 
 performingUnit: TBD
+
+# Cambio understanding of the terms
+careUnit: Organisational unit that provides healthcare within a healthcare organisation. Headed by a manager with medical responsibility.
+
+careProvider:  Juridical organisation as a county council, a private hospital or a private primary care centre. It can also be e.g. a private doctor or private physiotherapist. 
+
+performingUnit: The organisational unit where the patient’s care takes place
