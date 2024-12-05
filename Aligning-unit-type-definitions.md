@@ -31,11 +31,15 @@ careProvider:  TBD
 performingUnit: TBD
 
 # Medrave understanding of the terms
-careUnit: TBD
+careUnit: Generally refers to the "performing care unit," which points to the lowest hierarchical level in HSA that is not a user.
 
-careProvider:  TBD
+careProvider: The practitioner responsible for this encounter, identified by HSA (at the individual level).
 
-performingUnit: TBD
+performingUnit: Same type as the care unit. 
+
+
+Separate fields for "Performing" and "Responsible" Care Units are generally not available. I believe the idea is to enable departments within a care unit to achieve more structure. However, this feature has led some regions to get "creative" with their organizational structures. 😄 Normally, you only document the lowest level of the HSA Care Unit and then refer to the HSA hierarchy.
+In one example, the region has all of their occupational therapists document their encounters under a separate common unit in the region (performing unit), rather than the actual unit they are physically working in. They then document the "real" care unit they are part of in the "responsible care unit" field.
 
 # Webdoc understanding of the terms
 
