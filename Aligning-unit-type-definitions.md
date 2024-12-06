@@ -31,7 +31,7 @@ careUnit Webdoc: HSA level 4 - the unit/department of a care provider actually p
 
 careUnit Cambio: Organisational unit that provides healthcare within a healthcare organisation. Headed by a manager with medical responsibility.
 
-careUnit Karolinska:
+careUnit Karolinska: Organizational unit which in the Swedish Patient Data Act is the unit which rules and laws are related to
 
 careUnit eHalsomyndigheten:
 
@@ -42,7 +42,7 @@ careProvider Webdoc: HSA level 3 - the legal entity - juridisk person.
 
 careProvider Cambio:  Juridical organisation as a county council, a private hospital or a private primary care centre. It can also be e.g. a private doctor or private physiotherapist. 
 
-careProvider Karolinska:
+careProvider Karolinska: Organizational unit which in the Swedish Patient Data Act is the legal person which rules and laws are related to
 
 careProvider eHalsomyndigheten:
 
@@ -53,16 +53,16 @@ performingUnit Webdoc: Always the same as the careUnit.
 
 performingUnit Cambio: The organisational unit where the patient’s care takes place
 
-performingUnit Karolinska:
+performingUnit Karolinska: The lowest level of organizational unit where healthcare is performed
 
 performingUnit eHalsomyndigheten:
 
 # Karolinska understanding of the terms
-careUnit: TBD
+careUnit: Organizational unit which in the Swedish Patient Data Act is the unit which rules and laws are related to
 
-careProvider:  TBD
+careProvider: Organizational unit which in the Swedish Patient Data Act is the legal person which rules and laws are related to
 
-performingUnit: TBD
+performingUnit: The lowest level of organizational unit where healthcare is performed
 
 # Medrave understanding of the terms
 careUnit: Generally refers to the "performing care unit," which points to the lowest hierarchical level in HSA that is not a user.
