@@ -24,6 +24,7 @@ careProvider = careUnit = performingUnit
 Daniel idea: map all this to relevant HSA levels.
 
 # Combined understanding
+## careUnit
 careUnit Medrave: Generally refers to the "performing care unit," which points to the lowest hierarchical level in HSA that is not a user.
 
 careUnit Webdoc: HSA level 4 - the unit/department of a care provider actually performing and being responsible for the care.
@@ -34,6 +35,7 @@ careUnit Karolinska:
 
 careUnit eHalsomyndigheten:
 
+## careProvider
 careProvider Medrave: The practitioner responsible for this encounter, identified by HSA (at the individual level).
 
 careProvider Webdoc: HSA level 3 - the legal entity - juridisk person. 
@@ -44,6 +46,7 @@ careProvider Karolinska:
 
 careProvider eHalsomyndigheten:
 
+## performingUnit
 performingUnit Medrave: Same type as the care unit. 
 
 performingUnit Webdoc: Always the same as the careUnit.
