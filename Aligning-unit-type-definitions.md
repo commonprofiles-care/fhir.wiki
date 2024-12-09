@@ -25,13 +25,13 @@ Daniel idea: map all this to relevant HSA levels.
 
 # Combined understanding
 ## careUnit
-careUnit Medrave: Generally refers to the "performing care unit," which points to the lowest hierarchical level in HSA that is not a user.
+careUnit Medrave: HSA level 4 - Generally refers to the "performing care unit," which points to the lowest hierarchical level in HSA that is not a user.
 
-careUnit Webdoc: HSA level 4 - the unit/department of a care provider actually performing and being responsible for the care.
+careUnit Webdoc: HSA level 4 - the unit/department of a care provider actually performing and being responsible for the care, always the performing care unit as well.
 
 careUnit Cambio: Organisational unit that provides healthcare within a healthcare organisation. Headed by a manager with medical responsibility.
 
-careUnit Karolinska: Organizational unit which in the Swedish Patient Data Act is the unit which rules and laws are related to
+careUnit Karolinska: Organizational unit which in the Swedish Patient Data Act is the unit which rules and laws are related to, and which provides healthcare - 
 
 careUnit eHalsomyndigheten:
 
