@@ -33,7 +33,7 @@ careUnit Cambio: Organisational unit that provides healthcare within a healthcar
 
 careUnit Karolinska: Organizational unit which in the Swedish Patient Data Act is the unit which rules and laws are related to, and which provides healthcare - 
 
-careUnit eHalsomyndigheten:
+careUnit eHalsomyndigheten: Same as Termbanken above.
 
 ## careProvider
 careProvider Medrave: The practitioner responsible for this encounter, identified by HSA (at the individual level).
