@@ -44,7 +44,7 @@ careProvider Cambio:  Juridical organisation as a county council, a private hosp
 
 careProvider Karolinska: Organizational unit which in the Swedish Patient Data Act is the legal person which rules and laws are related to
 
-careProvider eHalsomyndigheten: government agency, region, municipality, other legal entity or sole proprietorship that conducts health and medical care activities (sv. statlig myndighet, region, kommun, annan juridisk person eller enskild näringsidkare som bedriver hälso- och sjukvårdsverksamhet) (2 kap. 3 § hälso- och sjukvårdslagen (2017:30)) [Termbanken](https://termbank.socialstyrelsen.se/article.php?tid=629&src_lang=swe)
+careProvider eHalsomyndigheten: same as Termbanken above.
 
 ## performingUnit
 performingUnit Medrave: Same type as the care unit. 
